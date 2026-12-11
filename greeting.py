@@ -1,4 +1,5 @@
 def greet(name):
+    name = name.strip() or "friend"
     return f"Hello, {name}!"
 
 
