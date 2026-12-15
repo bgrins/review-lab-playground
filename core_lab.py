@@ -30,6 +30,8 @@ def step_4(job):
 
 def step_5(job):
     job.count += 5
+    job.notify()
+    job.log(5)
     return job
 
 
